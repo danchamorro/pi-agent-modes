@@ -8,12 +8,16 @@ This project uses [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+## [1.1.4] - 2026-08-23
+
 ### Changed
 
 - Migrated Pi peer dependencies and imports from `@mariozechner/*` to
   `@earendil-works/*` for Pi 0.74.0 and newer.
 - Added an explicit peer dependency on `@earendil-works/pi-agent-core`
   because the extension imports `ThinkingLevel` from that package.
+- Moved development and releases to the standalone
+  [`pi-agent-modes`](https://github.com/danchamorro/pi-agent-modes) repository.
 
 ## [1.1.3] - 2026-04-03
 
